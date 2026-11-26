@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: anabella-proposal
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

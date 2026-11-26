@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#e9f5ef">
+    <meta name="description" content="A little note for Anabella.">
+    <title>A little question for Anabella</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="scene scene-river active" id="proposal" aria-labelledby="proposal-title">
+        <div class="sky-glow" aria-hidden="true"></div>
+        <div class="cloud cloud-one" aria-hidden="true"></div>
+        <div class="cloud cloud-two" aria-hidden="true"></div>
+        <div class="distant-hills" aria-hidden="true"></div>
+        <div class="field" aria-hidden="true"></div>
+        <div class="river" aria-hidden="true"></div>
+        <div class="river-shine" aria-hidden="true"></div>
+        <div class="rock rock-one" aria-hidden="true"></div>
+        <div class="rock rock-two" aria-hidden="true"></div>
+        <div class="rock rock-three" aria-hidden="true"></div>
+
+        <aside class="love-notes" aria-live="polite" aria-atomic="true">
+          <span class="note-kicker">a little love note</span>
+          <span class="note-line" id="note-line">Somewhere, a new story begins.</span>
+        </aside>
+
+        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+          <span aria-hidden="true">♫</span><span id="music-label">Play music</span>
+        </button>
+        <audio id="background-music" loop preload="none"></audio>
+
+        <div class="proposal-card">
+          <div class="card-sparkle" aria-hidden="true">✦</div>
+          <p class="eyebrow">A tiny question, just for you</p>
+          <h1 id="proposal-title" class="wave-title">
+            <span>H</span><span>e</span><span>y</span><span class="letter-space"> </span>
+            <span>B</span><span>e</span><span>a</span><span>u</span><span>t</span><span>i</span><span>f</span><span>u</span><span>l</span>
+          </h1>
+          <p class="intro">I hope you are having a nice time, but I want to interrupt it with a question 😊 😊</p>
+          <p class="question">Anabella, would you like to be my girlfriend?</p>
+          <div class="choices" id="choices">
+            <button class="button button-yes" id="yes-button" type="button">
+              <span>Yes</span><span aria-hidden="true">♡</span>
+            </button>
+            <button class="button button-no" id="no-button" type="button" aria-describedby="no-hint">
+              Not now
+            </button>
+          </div>
+          <p class="no-hint" id="no-hint">The shy button may scoot away—but your answer is always yours.</p>
+          <p class="response" id="response" aria-live="polite"></p>
+        </div>
+
+        <div class="bird-courier" id="bird-courier" aria-hidden="true">
+          <svg viewBox="0 0 180 130" role="img">
+            <path class="bird-wing" d="M75 54 Q48 20 24 31 Q42 37 44 59 Q29 49 17 58 Q42 68 59 75Z"/>
+            <ellipse cx="93" cy="69" rx="38" ry="25" class="bird-body"/>
+            <circle cx="125" cy="53" r="20" class="bird-body"/>
+            <path d="M142 51 L164 58 L142 64Z" class="bird-beak"/>
+            <circle cx="130" cy="49" r="2.8" fill="#243d34"/>
+            <path d="M72 85 L68 103 M100 91 L102 107" class="bird-leg"/>
+            <path d="M68 104 Q80 107 85 103 M98 108 Q109 110 115 106" class="bird-leg"/>
+            <path d="M79 70 Q91 79 105 68" class="flower-stem"/>
+            <path d="M91 77 Q83 73 82 68 Q91 68 94 74 M98 73 Q103 68 109 70 Q106 77 99 78" class="flower-leaf"/>
+            <circle cx="81" cy="65" r="7" class="flower-petal"/>
+            <circle cx="90" cy="61" r="7" class="flower-petal"/>
+            <circle cx="97" cy="67" r="7" class="flower-petal"/>
+            <circle cx="91" cy="72" r="7" class="flower-petal"/>
+            <circle cx="90" cy="66" r="4" class="flower-center"/>
+          </svg>
+        </div>
+        <div class="effects-layer" id="effects-layer" aria-hidden="true"></div>
+      </section>
+
+      <section class="scene scene-meadow" id="thank-you" aria-labelledby="thank-you-title" hidden>
+        <div class="meadow-sky" aria-hidden="true">
+          <div class="meadow-cloud cloud-a"></div>
+          <div class="meadow-cloud cloud-b"></div>
+          <div class="meadow-cloud cloud-c"></div>
+        </div>
+        <div class="meadow-hills" aria-hidden="true"></div>
+        <div class="flower-field" id="flower-field" aria-hidden="true"></div>
+        <div class="butterflies-layer" id="butterflies-layer" aria-hidden="true"></div>
+
+        <aside class="love-notes" aria-live="polite" aria-atomic="true">
+          <span class="note-kicker">a little love note</span>
+          <span class="note-line">I’ll meet each moment with care.</span>
+        </aside>
+
+        <button class="music-toggle" type="button" data-music-toggle aria-pressed="false">
+          <span aria-hidden="true">♫</span><span data-music-label>Play music</span>
+        </button>
+
+        <article class="letter-card">
+          <div class="letter-flower" aria-hidden="true">✿</div>
+          <p class="eyebrow">For Anabella, with a happy heart</p>
+          <h2 id="thank-you-title">You just made my day.</h2>
+          <p>Thank you for saying yes, Anabella. I know every lovely story is built one honest moment at a time, and I’m grateful we get to begin ours.</p>
+          <p>I’ll do my best to make you feel cherished, listened to, and safe to be completely yourself. No grand promises to rush us—just patience, kindness, and a heart that’s excited to know you better.</p>
+          <p class="letter-signoff">Here’s to all the little memories ahead <span aria-hidden="true">♡</span></p>
+          <button class="button button-back" id="back-button" type="button">Read my question again</button>
+        </article>
+        <p class="meadow-caption">A new beginning, at your own pace.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
